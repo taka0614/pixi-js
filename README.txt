@@ -1,5 +1,4 @@
-V5: 全ファイルを同じディレクトリに配置。PixiJS 7.4.3 CDNが必要。
-腕マスクを狭め、髪の混入を抑制。肘側の変形を固定し、手振り強度を調整可能。
-character.play('wave'); character.setTalking(true); character.setTalking(false);
-character.setOptions({blink:true,breath:true,hair:false}); character.stop();
-表情は簡易メッシュ変形。隠れた部分の補完なし。大きな動きでは境界が見える可能性あり。
+V8 試作版
+全ファイルを同じフォルダへアップロード。PixiJS CDNが必要。
+元画像の左右脚を分離し、靴下の画素から膝の補完素材を作成。しゃがみ時のみ使用。
+元画像にない面を正確に復元したものではありません。ブラウザ実動作未確認。
